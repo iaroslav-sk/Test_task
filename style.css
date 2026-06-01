@@ -1,0 +1,74 @@
+th, td {
+  padding: 3px 6px 6px 6px;
+border: 1px solid #000;
+}
+.row-number {
+    text-align: center;
+    font-weight: bold;
+
+}
+.keyword {
+      color: red;
+      font-weight: bold;
+    }
+
+    .table {
+        background-color: silver;
+      width: 100%;
+      border-collapse: collapse;
+      
+    }
+
+/* Стилі для кастомного чекбоксу */
+
+.custom-checkbox {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  font-family: sans-serif;
+  user-select: none;
+}
+
+.custom-checkbox input {
+  display: none;
+}
+
+.custom-checkbox .checkmark {
+  width: 20px;
+  height: 20px;
+  border: 2px solid #cbd5e1;
+  border-radius: 6px;
+  position: relative;
+  transition: all 0.2s ease-in-out;
+  background-color: #fff;
+}
+
+.custom-checkbox:hover input ~ .checkmark {
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 4px rgba(59, 130, 246, 0.1);
+}
+
+.custom-checkbox input:checked ~ .checkmark {
+  background-color: #3b82f6;
+  border-color: #3b82f6;
+}
+
+.custom-checkbox .checkmark::after {
+  content: "";
+  position: absolute;
+  display: none;
+  left: 6px;
+  top: 2px;
+  width: 5px;
+  height: 10px;
+  border: solid white;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+}
+
+.custom-checkbox input:checked ~ .checkmark::after {
+  display: block;
+}
+
+
